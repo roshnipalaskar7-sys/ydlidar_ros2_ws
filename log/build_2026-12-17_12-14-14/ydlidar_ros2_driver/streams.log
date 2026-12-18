@@ -1,0 +1,74 @@
+[0.017s] Invoking command in '/home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /home/srushti/.local/bin/cmake /home/srushti/ydlidar_ros2_ws/src/ydlidar_ros2_driver -Dydlidar_sdk_DIR=/usr/local/lib/cmake/ydlidar_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/srushti/ydlidar_ros2_ws/install/ydlidar_ros2_driver
+[0.191s] [33mCMake Warning (deprecated) at CMakeLists.txt:2 (cmake_minimum_required):
+[0.191s]   Compatibility with CMake < 3.10 will be removed from a future version of
+[0.191s]   CMake.
+[0.191s] 
+[0.191s]   Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+[0.192s]   to tell CMake that the project requires at least <min> but has been updated
+[0.192s]   to work with policies introduced by <max> or earlier.
+[0.192s] This warning is for project developers.  Use -Wno-author or -Wno-deprecated
+[0.192s] to suppress it.
+[0.192s] [0m
+[0.291s] -- The C compiler identification is GNU 11.4.0
+[0.461s] -- The CXX compiler identification is GNU 11.4.0
+[0.493s] -- Detecting C compiler ABI info
+[0.646s] -- Detecting C compiler ABI info - done
+[0.705s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.707s] -- Detecting C compile features
+[0.708s] -- Detecting C compile features - done
+[0.750s] -- Detecting CXX compiler ABI info
+[0.918s] -- Detecting CXX compiler ABI info - done
+[0.980s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.981s] -- Detecting CXX compile features
+[0.983s] -- Detecting CXX compile features - done
+[1.014s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.483s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[1.655s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.768s] -- Found rclcpp: 16.0.21 (/opt/ros/humble/share/rclcpp/cmake)
+[1.893s] -- Found rosidl_generator_c: 3.1.9 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.905s] -- Found rosidl_adapter: 3.1.9 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.927s] -- Found rosidl_generator_cpp: 3.1.9 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.961s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.004s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.123s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.129s] -- Found rmw_cyclonedds_cpp: 1.3.5 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[2.188s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[2.210s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[2.377s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[2.381s] -- Found Threads: TRUE
+[2.576s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[2.664s] -- Found visualization_msgs: 4.9.2 (/opt/ros/humble/share/visualization_msgs/cmake)
+[2.722s] -- Found std_srvs: 4.9.2 (/opt/ros/humble/share/std_srvs/cmake)
+[2.765s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[3.113s] -- Added test 'copyright' to check source files copyright and LICENSE
+[3.128s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[3.129s] -- Configured cppcheck include dirs: /home/srushti/ydlidar_ros2_ws/src/ydlidar_ros2_driver/src
+[3.129s] -- Configured cppcheck exclude dirs and/or files: 
+[3.141s] -- Added test 'cpplint' to check C / C++ code against the Google style
+[3.142s] -- Configured cpplint exclude dirs and/or files: 
+[3.148s] -- Added test 'flake8' to check Python code syntax and style conventions
+[3.153s] -- Added test 'lint_cmake' to check CMake code style
+[3.156s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[3.165s] -- Added test 'uncrustify' to check C / C++ code style
+[3.166s] -- Configured uncrustify additional arguments: 
+[3.169s] -- Added test 'xmllint' to check XML markup files
+[3.176s] -- Configuring done (3.0s)
+[3.222s] -- Generating done (0.0s)
+[3.293s] -- Build files have been written to: /home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver
+[3.325s] Invoked command in '/home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /home/srushti/.local/bin/cmake /home/srushti/ydlidar_ros2_ws/src/ydlidar_ros2_driver -Dydlidar_sdk_DIR=/usr/local/lib/cmake/ydlidar_sdk -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/srushti/ydlidar_ros2_ws/install/ydlidar_ros2_driver
+[3.332s] Invoking command in '/home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /home/srushti/.local/bin/cmake --build /home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver -- -j6 -l6
+[3.558s] [ 25%] [32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_node.dir/src/ydlidar_ros2_driver_node.cpp.o[0m
+[3.560s] [ 50%] [32mBuilding CXX object CMakeFiles/ydlidar_ros2_driver_client.dir/src/ydlidar_ros2_driver_client.cpp.o[0m
+[3.818s] In file included from [01m[K/usr/local/include/src/CYdLidar.h:48[m[K,
+[3.818s]                  from [01m[K/home/srushti/ydlidar_ros2_ws/src/ydlidar_ros2_driver/src/ydlidar_ros2_driver_node.cpp:16[m[K:
+[3.819s] [01m[K/usr/local/include/core/common/DriverInterface.h:10:10:[m[K [01;31m[Kfatal error: [m[Kydlidar_config.h: No such file or directory
+[3.819s]    10 | #include [01;31m[K"ydlidar_config.h"[m[K
+[3.819s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~[m[K
+[3.819s] compilation terminated.
+[3.823s] gmake[2]: *** [CMakeFiles/ydlidar_ros2_driver_node.dir/build.make:79: CMakeFiles/ydlidar_ros2_driver_node.dir/src/ydlidar_ros2_driver_node.cpp.o] Error 1
+[3.823s] gmake[1]: *** [CMakeFiles/Makefile2:156: CMakeFiles/ydlidar_ros2_driver_node.dir/all] Error 2
+[3.824s] gmake[1]: *** Waiting for unfinished jobs....
+[22.469s] [ 75%] [1m[32mLinking CXX executable ydlidar_ros2_driver_client[0m
+[23.620s] [ 75%] Built target ydlidar_ros2_driver_client
+[23.622s] gmake: *** [Makefile:146: all] Error 2
+[23.628s] Invoked command in '/home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /home/srushti/.local/bin/cmake --build /home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver -- -j6 -l6

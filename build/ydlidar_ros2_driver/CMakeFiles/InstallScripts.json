@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

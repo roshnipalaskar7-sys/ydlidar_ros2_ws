@@ -1,0 +1,4 @@
+Invoking command in '/home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /home/srushti/.local/bin/cmake --build /home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver -- -j6 -l6
+Invoked command in '/home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /home/srushti/.local/bin/cmake --build /home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver -- -j6 -l6
+Invoking command in '/home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver': CMAKE_PREFIX_PATH=/opt/ros/humble /home/srushti/.local/bin/cmake --install /home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver
+Invoked command in '/home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /home/srushti/.local/bin/cmake --install /home/srushti/ydlidar_ros2_ws/build/ydlidar_ros2_driver
